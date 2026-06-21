@@ -1,0 +1,414 @@
+{
+"players":[
+ {
+  "id": 1,
+  "name": "Virat Kohli",
+  "country": "India",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/9\/9b\/Virat_Kohli_in_PMO_New_Delhi.jpg\/250px-Virat_Kohli_in_PMO_New_Delhi.jpg",
+  "biography": "Virat Kohli is an Indian international cricketer and former captain of India. Known for consistency and aggressive batting."
+ },
+ {
+  "id": 2,
+  "name": "Steve Smith",
+  "country": "Australia",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/1\/11\/Steve_Smith_%28cricketer%29%2C_2014_%28cropped%29.jpg\/960px-Steve_Smith_%28cricketer%29%2C_2014_%28cropped%29.jpg",
+  "biography": "Steve Smith is an Australian top-order batter known for his unorthodox technique and high Test average."
+ },
+ {
+  "id": 3,
+  "name": "Ben Stokes",
+  "country": "England",
+  "role": "All-rounder",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/d\/db\/3_14_Captain_Ben_%28cropped%29_%28cropped%29.jpg\/250px-3_14_Captain_Ben_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "biography": "Ben Stokes is an English all-rounder known for match-winning performances in ICC events."
+ },
+ {
+  "id": 4,
+  "name": "Jasprit Bumrah",
+  "country": "India",
+  "role": "Bowler",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/0\/02\/Jasprit_Bumrah_in_PMO_New_Delhi.jpg",
+  "biography": "Jasprit Bumrah is India s premier fast bowler known for yorkers and death bowling skills."
+ },
+ {
+  "id": 5,
+  "name": "Rohit Sharma",
+  "country": "India",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/8\/8c\/Rohit_Sharma_2018.jpg",
+  "biography": "Rohit Sharma is an Indian opener known for elegant stroke play and multiple double centuries in ODIs."
+ },
+ {
+  "id": 6,
+  "name": "KL Rahul",
+  "country": "India",
+  "role": "Wicketkeeper Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/7\/75\/KL_Rahul.jpg",
+  "biography": "KL Rahul is a stylish Indian batter capable of playing across all formats."
+ },
+ {
+  "id": 7,
+  "name": "Hardik Pandya",
+  "country": "India",
+  "role": "All-rounder",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/f\/fc\/Hardik_Pandya.jpg",
+  "biography": "Hardik Pandya is an Indian fast-bowling all-rounder known for explosive batting."
+ },
+ {
+  "id": 8,
+  "name": "MS Dhoni",
+  "country": "India",
+  "role": "Wicketkeeper Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/2\/25\/MS_Dhoni_2011.jpg",
+  "biography": "MS Dhoni is one of the greatest captains in cricket history and a legendary finisher."
+ },
+ {
+  "id": 9,
+  "name": "Shubman Gill",
+  "country": "India",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/1\/15\/Shubman_Gill.jpg",
+  "biography": "Shubman Gill is a young Indian opener known for elegant batting technique."
+ },
+ {
+  "id": 10,
+  "name": "Joe Root",
+  "country": "England",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/51\/Joe_Root_2017.jpg",
+  "biography": "Joe Root is an English batter famous for consistency in Test cricket."
+ },
+ {
+  "id": 11,
+  "name": "Jos Buttler",
+  "country": "England",
+  "role": "Wicketkeeper Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/3\/32\/Jos_Buttler_2022.jpg",
+  "biography": "Jos Buttler is an explosive English white-ball batter and wicketkeeper."
+ },
+ {
+  "id": 12,
+  "name": "Kane Williamson",
+  "country": "New Zealand",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/1\/1c\/Kane_Williamson.jpg",
+  "biography": "Kane Williamson is known for calm leadership and technically sound batting."
+ },
+ {
+  "id": 13,
+  "name": "Trent Boult",
+  "country": "New Zealand",
+  "role": "Bowler",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/57\/Trent_Boult.jpg",
+  "biography": "Trent Boult is a left-arm pacer known for swing bowling."
+ },
+ {
+  "id": 14,
+  "name": "Babar Azam",
+  "country": "Pakistan",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/2\/2c\/Babar_Azam.jpg",
+  "biography": "Babar Azam is Pakistan s premier batter with excellent consistency."
+ },
+ {
+  "id": 15,
+  "name": "Shaheen Afridi",
+  "country": "Pakistan",
+  "role": "Bowler",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/6\/6f\/Shaheen_Afridi.jpg",
+  "biography": "Shaheen Afridi is a left-arm fast bowler known for pace and swing."
+ },
+ {
+  "id": 16,
+  "name": "David Warner",
+  "country": "Australia",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/e3\/David_Warner.jpg",
+  "biography": "David Warner is an aggressive Australian opener across formats."
+ },
+ {
+  "id": 17,
+  "name": "Pat Cummins",
+  "country": "Australia",
+  "role": "Bowler",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/8\/8a\/Pat_Cummins.jpg",
+  "biography": "Pat Cummins is Australia s fast bowler and captain."
+ },
+ {
+  "id": 18,
+  "name": "Glenn Maxwell",
+  "country": "Australia",
+  "role": "All-rounder",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/92\/Glenn_Maxwell.jpg",
+  "biography": "Glenn Maxwell is famous for innovative and explosive batting."
+ },
+ {
+  "id": 19,
+  "name": "Rashid Khan",
+  "country": "Afghanistan",
+  "role": "Bowler",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/d1\/Rashid_Khan.jpg",
+  "biography": "Rashid Khan is one of the world s best T20 leg spinners."
+ },
+ {
+  "id": 20,
+  "name": "Mohammad Nabi",
+  "country": "Afghanistan",
+  "role": "All-rounder",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/7\/73\/Mohammad_Nabi.jpg",
+  "biography": "Mohammad Nabi is an experienced Afghan all-rounder."
+ },
+ {
+  "id": 21,
+  "name": "Quinton de Kock",
+  "country": "South Africa",
+  "role": "Wicketkeeper Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/e7\/Quinton_de_Kock.jpg",
+  "biography": "Quinton de Kock is a destructive South African opener and wicketkeeper."
+ },
+ {
+  "id": 22,
+  "name": "Kagiso Rabada",
+  "country": "South Africa",
+  "role": "Bowler",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/0\/09\/Kagiso_Rabada.jpg",
+  "biography": "Kagiso Rabada is a fast bowler known for pace and aggression."
+ },
+ {
+  "id": 23,
+  "name": "Marnus Labuschagne",
+  "country": "Australia",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/4\/43\/Marnus_Labuschagne.jpg",
+  "biography": "Marnus Labuschagne is a top-ranked Australian Test batter."
+ },
+ {
+  "id": 24,
+  "name": "Suryakumar Yadav",
+  "country": "India",
+  "role": "Batsman",
+  "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/f\/f5\/Suryakumar_Yadav.jpg",
+  "biography": "Suryakumar Yadav is known for innovative T20 batting."
+ }
+],
+"player_stats":[
+ {
+  "id": 1,
+  "player_id": 1,
+  "matches": 292,
+  "runs": 13848,
+  "wickets": 4,
+  "average": 57.3,
+  "strike_rate": 93.2
+ },
+ {
+  "id": 2,
+  "player_id": 2,
+  "matches": 170,
+  "runs": 8644,
+  "wickets": 17,
+  "average": 61.5,
+  "strike_rate": 87.1
+ },
+ {
+  "id": 3,
+  "player_id": 3,
+  "matches": 120,
+  "runs": 5200,
+  "wickets": 180,
+  "average": 38.4,
+  "strike_rate": 95.6
+ },
+ {
+  "id": 4,
+  "player_id": 4,
+  "matches": 90,
+  "runs": 120,
+  "wickets": 170,
+  "average": 22.1,
+  "strike_rate": 45
+ },
+ {
+  "id": 5,
+  "player_id": 5,
+  "matches": 260,
+  "runs": 10866,
+  "wickets": 9,
+  "average": 49,
+  "strike_rate": 90.5
+ },
+ {
+  "id": 6,
+  "player_id": 6,
+  "matches": 80,
+  "runs": 2800,
+  "wickets": 2,
+  "average": 42.4,
+  "strike_rate": 88.2
+ },
+ {
+  "id": 7,
+  "player_id": 7,
+  "matches": 95,
+  "runs": 1900,
+  "wickets": 75,
+  "average": 31.5,
+  "strike_rate": 112.5
+ },
+ {
+  "id": 8,
+  "player_id": 8,
+  "matches": 350,
+  "runs": 10773,
+  "wickets": 1,
+  "average": 50.6,
+  "strike_rate": 87.3
+ },
+ {
+  "id": 9,
+  "player_id": 9,
+  "matches": 45,
+  "runs": 2100,
+  "wickets": 0,
+  "average": 58.1,
+  "strike_rate": 102.7
+ },
+ {
+  "id": 10,
+  "player_id": 10,
+  "matches": 180,
+  "runs": 8900,
+  "wickets": 26,
+  "average": 50.8,
+  "strike_rate": 86.1
+ },
+ {
+  "id": 11,
+  "player_id": 11,
+  "matches": 170,
+  "runs": 4800,
+  "wickets": 10,
+  "average": 41.3,
+  "strike_rate": 118
+ },
+ {
+  "id": 12,
+  "player_id": 12,
+  "matches": 165,
+  "runs": 7200,
+  "wickets": 5,
+  "average": 48.5,
+  "strike_rate": 82.2
+ },
+ {
+  "id": 13,
+  "player_id": 13,
+  "matches": 120,
+  "runs": 150,
+  "wickets": 210,
+  "average": 24,
+  "strike_rate": 44.5
+ },
+ {
+  "id": 14,
+  "player_id": 14,
+  "matches": 130,
+  "runs": 6200,
+  "wickets": 3,
+  "average": 56.1,
+  "strike_rate": 89.7
+ },
+ {
+  "id": 15,
+  "player_id": 15,
+  "matches": 75,
+  "runs": 80,
+  "wickets": 145,
+  "average": 19.5,
+  "strike_rate": 48.1
+ },
+ {
+  "id": 16,
+  "player_id": 16,
+  "matches": 155,
+  "runs": 6932,
+  "wickets": 0,
+  "average": 45.9,
+  "strike_rate": 96.4
+ },
+ {
+  "id": 17,
+  "player_id": 17,
+  "matches": 110,
+  "runs": 210,
+  "wickets": 190,
+  "average": 21.3,
+  "strike_rate": 51.6
+ },
+ {
+  "id": 18,
+  "player_id": 18,
+  "matches": 140,
+  "runs": 3400,
+  "wickets": 70,
+  "average": 35.7,
+  "strike_rate": 126.3
+ },
+ {
+  "id": 19,
+  "player_id": 19,
+  "matches": 95,
+  "runs": 300,
+  "wickets": 130,
+  "average": 17.8,
+  "strike_rate": 62
+ },
+ {
+  "id": 20,
+  "player_id": 20,
+  "matches": 160,
+  "runs": 3100,
+  "wickets": 95,
+  "average": 28.6,
+  "strike_rate": 97
+ },
+ {
+  "id": 21,
+  "player_id": 21,
+  "matches": 145,
+  "runs": 5500,
+  "wickets": 0,
+  "average": 44.1,
+  "strike_rate": 95.2
+ },
+ {
+  "id": 22,
+  "player_id": 22,
+  "matches": 100,
+  "runs": 180,
+  "wickets": 165,
+  "average": 20.1,
+  "strike_rate": 49.5
+ },
+ {
+  "id": 23,
+  "player_id": 23,
+  "matches": 60,
+  "runs": 3200,
+  "wickets": 1,
+  "average": 59.4,
+  "strike_rate": 84.9
+ },
+ {
+  "id": 24,
+  "player_id": 24,
+  "matches": 55,
+  "runs": 2100,
+  "wickets": 0,
+  "average": 46.2,
+  "strike_rate": 172.4
+ }
+]
+}
